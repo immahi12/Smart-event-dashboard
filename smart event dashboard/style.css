@@ -1,0 +1,112 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    overflow: hidden;
+    background-color: aqua;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.heading
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 10vh;
+    font-size: 3vw;
+    text-align: center;
+    font-weight: 900;
+    color: white;
+}
+.main
+{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0vh 2vw 15vh 2vw;
+    gap: 2vw;
+}
+.left
+{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    width: 30%;
+    height: 100%;
+    border-radius: 30px;
+    border: 10px solid black;
+    padding: 1vw;
+}
+.right
+{
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    padding: 2vw;
+    width: 70%;
+    height: 100%;
+    border: 10px solid black;
+    border-radius: 30px;
+}
+.left_head
+{
+    font-size: 2vw;
+}
+.event_title
+{
+    font-weight: 900;
+}
+.event_title_input
+{
+    height: 5vh;
+    border-radius: 10px;
+}
+.event_date
+{
+    font-weight: 900;
+}
+.event_date_input
+{
+    height: 5vh;
+    border-radius: 10px;
+}
+.category
+{
+    font-weight: 900;
+}
+.dropdown
+{
+    height: 5vh;
+    border-radius: 10px;
+}
+.description
+{
+    font-weight: 900;
+}
+.textarea
+{
+    height: 12vh;
+    border-radius: 10px;
+}
+.add_event_button
+{
+    height: 6vh;
+    border-radius: 10px;
+}
+.appended_div
+{
+    display: flex;
+    gap: 1vw;
+}
+.events_card
+{
+    height: 30vh;
+    width: 20vw;
+    background-color: red;
+}

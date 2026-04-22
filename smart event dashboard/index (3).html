@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="heading">Smart Event Dashboard</div>
+    <div class="main">
+      <form class="left" onsubmit="AddEvent(event)">
+        <h2 class="left_head">Add New Event</h2>
+        <label class="event_title" for="event_title">Event Title:</label>
+        <input class="event_title_input" name="title" type="text" /> <br />
+
+        <label class="event_date" for="event_date">Event Date:</label>
+        <input class="event_date_input" name="date" type="date" /> <br />
+
+        <label class="category" for="Category">Category:</label>
+        <select class="dropdown" name="category" id="">
+          <option value="">wdc</option>
+          <option value="">erve</option>
+          <option value="">erve</option>
+          <option value="">erver</option>
+        </select>
+
+        <label class="description" for="Description">Description:</label>
+        <textarea class="textarea" name="textarea" id=""></textarea>
+
+        <button type="submit" class="add_event_button">Add Event</button>
+      </form>
+      <div class="right">
+        <h2>My Events</h2>
+        <div class="buttons">
+          <button class="clear_all_events">Clear All Events</button>
+          <button class="add_sample_events">Add Sample Events</button>
+          <div class="appended_div"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
